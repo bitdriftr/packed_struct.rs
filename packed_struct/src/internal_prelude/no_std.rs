@@ -3,7 +3,7 @@ pub use core::marker::PhantomData;
 pub use core::iter;
 pub use core::cell::RefCell;
 pub use core::fmt;
-pub use core::fmt::{Debug, Display};
+pub use core::fmt::{Debug, Display, Formatter};
 pub use core::fmt::Write as FmtWrite;
 pub use core::fmt::Error as FmtError;
 pub use core::ops::Range;
